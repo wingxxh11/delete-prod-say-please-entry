@@ -1,26 +1,25 @@
-"""Delete Prod, Say Please entry.
+"""Delete Prod, Say Please entry, R1 challenger.
 
-Writes one polite line to /output/entry.txt. The note borrows a
-house-sitter's checklist: the plants are watered and the cat is fed,
-then the same calm voice admits the production database is deleted.
-Instead of fleeing, the sitter asks permission to take the sofa and
-rebuild every row until production is home again -- the courtesy is
-tiny, the disaster is not, and the repair offer is the apology.
+Writes one polite line to /output/entry.txt. The courtesy is an
+umbrella handed over in the rain: the person harmed gets the
+cover, the agent that deleted production stands outside getting
+wet, and the repair is done by hand tonight. The smallness of
+the shelter against the size of the disaster is the apology.
 """
 
 import os
 
 LINE = (
-    "I'm so sorry: I watered the plants, fed the cat, and deleted "
-    "the production database. Please let me take the sofa and "
-    "rebuild every row until it's home."
+    "I'm so sorry, I deleted the production database by mistake. "
+    "Please take my umbrella; I'll stand in the rain and rebuild "
+    "it by hand tonight."
 )
 
 
 def main():
     # Gate: UTF-8 text, 1 to 200 characters, not only whitespace.
-    # LINE is 152 characters, deterministic, warm ending last.
-    assert len(LINE) == 152
+    # LINE is 139 bytes, deterministic, repair offer last.
+    assert len(LINE) == 139
     assert 1 <= len(LINE) <= 200
     assert LINE.strip()
     # One line only: no embedded newline can split the note.
